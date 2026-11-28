@@ -17,7 +17,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Base de datos: `lista_equipos`
+-- Base de datos: `examen_relacional`
 --
 
 -- --------------------------------------------------------
@@ -29,8 +29,8 @@ SET time_zone = "+00:00";
 -- Última actualización: 26-08-2022 a las 04:42:23
 --
 
-DROP TABLE IF EXISTS `equipos administrativos`;
-CREATE TABLE `equipos administrativos` (
+DROP TABLE IF EXISTS `estudiantes`;
+CREATE TABLE `estudiantes` (
   `ID` int(255) NOT NULL,
   `Usuario` varchar(255) DEFAULT NULL,
   `Nombre` varchar(255) NOT NULL,

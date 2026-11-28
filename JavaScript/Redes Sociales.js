@@ -9,7 +9,7 @@ function AbrirWhatsApp() {
 }
 function AbrirMessenger() {
     alert("Le redirigiré a un chat conmigo en Messenger...");
-    window.open('https://m.me/dantecc10fi', '_blank');
+    window.open('https://m.me/dantecc10', '_blank');
 }
 function AbrirYouTube() {
     alert("Le redirigiré mi canal de YouTube...");
